@@ -1,0 +1,13 @@
+[INFO] [1797471651.408151984] [mission_node]: Mission node started: variant=35, route=R07, execute=True
+[WARN] [1797471651.411038565] [mission_node]: Input ages: map=inf/10.0s, scan=inf/2.0s, odometry=0.00/0.75s, status=inf/10.0s
+[INFO] [1797471652.347707224] [mission_node]: Mission preparation started at x=8.20, y=2.00
+[INFO] [1797471652.480295575] [mission_node]: Service prearm completed successfully
+[INFO] [1797471652.824089883] [mission_node]: Service guided completed successfully
+[INFO] [1797471653.523647838] [mission_node]: Service arm completed successfully
+[INFO] [1797471654.195532608] [mission_node]: Service takeoff completed successfully
+[INFO] [1797471664.616026998] [mission_node]: Takeoff confirmed. Mission navigation started.
+[WARN] [1797471714.519450316] [mission_node]: Path replanned after new SLAM obstacle. Total replans: 1
+[WARN] [1797471891.158134555] [mission_node]: Landing requested: mission_completed
+[INFO] [1797471891.423161472] [mission_node]: Service land completed successfully
+[INFO] [1797471901.089059774] [mission_node]: Service disarm completed successfully
+[INFO] [1797471901.328731778] [mission_node]: Mission finished: COMPLETED

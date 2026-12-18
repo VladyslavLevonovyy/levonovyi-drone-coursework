@@ -1,0 +1,36 @@
+[INFO] [1797557267.992278884] [mission_node]: Mission node started: variant=35, route=R07, execute=True
+[WARN] [1797557267.999272156] [mission_node]: Input ages: map=0.00/10.0s, scan=inf/2.0s, odometry=0.00/0.75s, status=inf/10.0s
+[WARN] [1797557269.301869861] [mission_node]: Input ages: map=0.11/10.0s, scan=0.37/2.0s, odometry=0.07/0.75s, status=inf/10.0s
+[INFO] [1797557269.720053347] [mission_node]: Requesting static obstacle at world=(0.57, 2.50)
+[INFO] [1797557269.821658155] [mission_node]: Gazebo confirmed static obstacle at world=(0.57, 2.50)
+[INFO] [1797557275.931671793] [mission_node]: Mission preparation started at x=0.00, y=0.00
+[INFO] [1797557275.936557207] [mission_node]: Service prearm completed successfully
+[INFO] [1797557276.713921917] [mission_node]: Service guided completed successfully
+[INFO] [1797557278.100277791] [mission_node]: Service arm completed successfully
+[INFO] [1797557279.093764596] [mission_node]: Service takeoff completed successfully
+[INFO] [1797557296.078567724] [mission_node]: Waypoint evidence CSV: /home/levonovyi/levonovyi_drone_coursework/recordings/waypoints_20261218_032816.csv
+[INFO] [1797557296.081499794] [mission_node]: Takeoff confirmed. Mission navigation started.
+[WARN] [1797557330.778365058] [mission_node]: Path replanned after new SLAM obstacle. Total replans: 1
+[WARN] [1797557371.984959697] [mission_node]: Path replanned after new SLAM obstacle. Total replans: 2
+[WARN] [1797557410.876566271] [mission_node]: Path replanned after new SLAM obstacle. Total replans: 3
+[WARN] [1797557482.028403999] [mission_node]: Path replanned after new SLAM obstacle. Total replans: 4
+[WARN] [1797557535.081881702] [mission_node]: Path replanned after new SLAM obstacle. Total replans: 5
+[WARN] [1797557596.322069609] [mission_node]: Path replanned. Total replans: 6
+[WARN] [1797557643.966172081] [mission_node]: Path replanned after new SLAM obstacle. Total replans: 7
+[INFO] [1797557863.270428940] [mission_node]: Waypoint 1 reached: target=(-4.800, 0.400), actual=(-4.800, 0.549), error=0.149 m
+[INFO] [1797557912.915193311] [mission_node]: Waypoint 2 reached: target=(-6.200, 1.100), actual=(-6.074, 0.993), error=0.165 m
+[WARN] [1797557936.944149581] [mission_node]: Path replanned after new SLAM obstacle. Total replans: 8
+[WARN] [1797557989.405218177] [mission_node]: Path replanned. Total replans: 9
+[WARN] [1797558037.053790397] [mission_node]: Path replanned after new SLAM obstacle. Total replans: 10
+[INFO] [1797558195.041543403] [mission_node]: Waypoint 3 reached: target=(-8.200, -0.200), actual=(-8.139, -0.039), error=0.172 m
+[INFO] [1797558256.257288324] [mission_node]: Dynamic obstacle candidate validated: map=(-8.260, 1.232), offset=0.05 m, alternative=19.15 m, clearance=0.650 m
+[INFO] [1797558256.260728024] [mission_node]: Requesting dynamic obstacle at world=(-8.23, 1.17)
+[INFO] [1797558256.274911974] [mission_node]: Gazebo confirmed dynamic obstacle at world=(-8.23, 1.17)
+[WARN] [1797558268.721689970] [mission_node]: Dynamic obstacle detected by SLAM/LiDAR; path replanned. Total replans: 11
+[WARN] [1797558291.290252313] [mission_node]: Path replanned. Total replans: 12
+[INFO] [1797558554.645287584] [mission_node]: Waypoint 4 reached: target=(-6.200, -1.400), actual=(-6.209, -1.226), error=0.174 m
+[INFO] [1797558611.183308269] [mission_node]: Waypoint 5 reached: target=(-4.800, -0.500), actual=(-4.902, -0.617), error=0.156 m
+[WARN] [1797558611.184836414] [mission_node]: Landing requested: mission_completed
+[INFO] [1797558611.422894631] [mission_node]: Service land completed successfully
+[INFO] [1797558626.880255491] [mission_node]: Service disarm completed successfully
+[INFO] [1797558627.318729797] [mission_node]: Mission finished: COMPLETED

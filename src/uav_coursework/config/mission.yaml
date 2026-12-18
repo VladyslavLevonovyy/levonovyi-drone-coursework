@@ -1,0 +1,37 @@
+variant: 35
+route: R07
+
+coordinates:
+  reference: initial_position
+  x_formula: "x0 - delta_x"
+  y_formula: "y0 - delta_y"
+
+planner:
+  algorithm: astar
+  connectivity: 8
+  heuristic: diagonal
+  heuristic_weight: 1.0
+  clearance_m: 0.6
+  unknown_cell_cost: 2.0
+
+motion:
+  max_speed_mps: 0.8
+  waypoint_tolerance_m: 0.20
+
+waypoints:
+  - delta_x: 4.8
+    delta_y: -0.4
+  - delta_x: 6.2
+    delta_y: -1.1
+  - delta_x: 8.2
+    delta_y: 0.2
+  - delta_x: 6.2
+    delta_y: 1.4
+  - delta_x: 4.8
+    delta_y: 0.5
+
+experiments:
+  waypoint_tolerance_m:
+    - 0.10
+    - 0.20
+    - 0.40
